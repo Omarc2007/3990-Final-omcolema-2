@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Discovery Page</title>
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Intro form, for users to input their preferences of musics and artists, 
+     this should be one time and use stored user data to make sure its not an every time step-->
+     <form class ="preferences-form" id ="preferences-form">
+        <h1>Welcome to Music Discovery</h1>
+        <div class ="music-preferences">
+            <h2>Music Preferences</h2>
+        <label for="music-preferences">Click to select your music genres:</label>
+       <label><input type="checkbox" id="music-preferences" name="music-preferences" value="Dance">Dance</label>
+
+        <label> <input type="checkbox" name="music-preferences" value="Pop">Pop</label>
+   
+       <label>  <input type="checkbox" name="music-preferences" value="Rock">Rock</label>
+
+        <label> <input type="checkbox" name="music-preferences" value="Jazz">Jazz</label>
+        </div>
+
+        <div class="artist-preferences">
+            <h2>Artist Preferences</h2>
+            <label for="artist-preferences">Click to select your favorite artists:</label>
+            <label><input type="checkbox" id="artist-preferences" name="artist-preferences" value="Michael Jackson">Michael Jackson</label>
+
+         <label><input type="checkbox" name="artist-preferences" value="Bruno Mars">Bruno Mars</label>
+        
+        <label><input type="checkbox" name="artist-preferences" value="Taylor Swift">Taylor Swift</label>
+    
+        <label> <input type="checkbox" name="artist-preferences" value="Donovan Malero">Donovan Malero</label>
+        </div>
+
+        <div class ="mood-preferences">
+            <h2>Mood Preferences</h2>
+        <label for="mood-preferences">Click to select your mood:</label>
+        <label><input type="checkbox" id="mood-preferences" name="mood-preferences" value="Happy">Happy</label>
+     
+        <label><input type ="checkbox" name="mood-preferences" value="Sad">Sad</label>
+   
+         <label><input type="checkbox" name="mood-preferences" value="Energetic">Energetic</label>
+   
+         <label><input type="checkbox" name="mood-preferences" value="Chill">Chill</label>
+
+        </div>
+
+
+        <button type="submit">Submit</button>
+
+     </form>
+
+
+<div class="home-page" id="home-page" hidden>
+    <!-- Nav Bar with Name of the Website, and then the Discover Button, Browse Crates, and Profile -->
+     <div class="nav-bar">
+        <h1>Music Discovery</h1>
+        <nav>
+            <ul>
+                <li><a href="#discover">Discover</a></li>
+                <li><a href="#browse">Browse Crates</a></li>
+                <li><a href="#profile">Profile</a></li>
+            </ul>
+        </nav>
+     </div>
+
+    <!-- Home Page, everything should be surface level before you have to click the actual screen to keep going-->
+
+
+
+
+    <!-- Find New Sounds where users can explore new music displaying 
+     the song title, artist, genres,  short descriptionand mood, with two buttons for pass or accept, 
+     if passed delete from potential songs, and if passed add to saved songs -->
+
+     <div class="find-new-sounds" id="discover">
+        <h1>Find New Sounds</h1>
+        <div id="featured-songs"></div>
+     </div>
+
+
+
+     <!--Search songs or artists and a filter tab to switch through genres, keywords should narrow the search, 
+     below should be songs with the title, aritst, genre and a view detail button-->
+     <div class="search-songs" id="browse">
+        <h1>Search Songs or Artists</h1>
+        <form class="search-bar" id="search-form">
+            <input type="text" id="search-input" placeholder="Search songs or artists..." aria-label="Search songs or artists">
+            <button type="submit" id="search-button">Search</button>
+        </form>
+        <div class="song-list" id="search-results"></div>
+     </div>
+
+    <!--My Collection, displating saved records, and an option to remove songs from the collection-->
+
+<div class="my-collection" id="profile">
+        <h1>My Collection</h1>
+        <div class="saved-song-list" id="songs-container"></div>
+     </div>
+    </div> 
+    <footer>Omar Coleman * Music Discovery</footer>
+    <script src="js/songs.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
